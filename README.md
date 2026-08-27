@@ -1,4 +1,5 @@
-### **Welcome to my Personal Financial Planning System, a Python-based project (in Chinese) developed to apply and strengthen my skills in Python programming, data analysis, data visualization, and financial planning. The goal of this project was to build a practical system that can organize and analyze personal financial data, helping users better understand their income, expenses, savings, investments, and overall financial situation. Through this project, I practiced working with data structures and dataframes, performing calculations and analysis, and transforming financial data into meaningful charts and visualizations. More importantly, this project was created from my personal interest in using data-driven approaches to better understand financial decisions and plan for the future, while developing practical skills that can be applied to real-world Data Analyst roles.**
+### **Welcome to my Personal Financial Planning System, a Python-based project (in Chinese)** 
+This project apply and strengthen my skills in Python programming, data analysis, data visualization, and financial planning. The goal of this project was to build a practical system that can organize and analyze personal financial data, helping users better understand their income, expenses, savings, investments, and overall financial situation. Through this project, I practiced working with data structures and dataframes, performing calculations and analysis, and transforming financial data into meaningful charts and visualizations. More importantly, this project was created from my personal interest in using data-driven approaches to better understand financial decisions and plan for the future, while developing practical skills that can be applied to real-world Data Analyst roles.
 
 ## 🎥 Project Demo(中文講解)
 
@@ -23,7 +24,12 @@
 - Create charts and visualizations to understand financial data
 - Apply Python and data analysis techniques to a real-world financial use case
 
-## Main Page
+## 🏠 Main Page
+
+The Main Page serves as the central interface of the Personal Financial Planning System. It provides an overview of the user's financial information and acts as the starting point for navigating to different features of the system. From the Main Page, users can access financial data, review key information, and navigate between different modules for managing and analyzing their personal finances.  
+
+(By simply entering the required information, such as numerical values, text, dates, and other relevant details.)
+
 ![Main Page](Main_Page.png)
 
 
